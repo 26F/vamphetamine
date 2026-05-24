@@ -23,6 +23,10 @@ use: (left  mouse) to select first frame
 use: (right mouse) to select last  frame
 use: (escape) to undo selection
 
+WASD
+a: move left
+d: move right
+
 hit: return to preview selection (ffplay)
 hit c to cut video (ffmpeg)
 hit r to randomize position within thumbnail preview

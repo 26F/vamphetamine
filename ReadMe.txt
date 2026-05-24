@@ -14,8 +14,8 @@ sdl2 0.38 with feature: image
 some of these require manual installation or setting up
 
 Usage: vamphetamine -i mymovie.mp4
-on first run: creats a mymovie.vdata dump of frames for fast indexing using SDL2 to view thumbs
-on subsequent runs: loads directly into the SDL2 for fast index.
+on first run: creates a mymovie.vdata dump of frames for fast indexing using SDL2 to view thumbs
+on subsequent run: loads directly into the SDL2 for fast index.
 
 USAGE of binary:
 
